@@ -10,19 +10,5 @@
     Example:
     `wp plugin install --activate gravityforms advanced-custom-fields-nav-menu-field advanced-custom-fields-pro classic-editor`
 
-    See below for more information about generate above command
+    You can use `wp plugin deactivate` and `wp plugin deactivate --uninstall` to deactivate/uninstall these plugins afterwards. Make sure you don't uninstall Matomo plugin otherwise all unpushed code changes will be lost!
 * Try to reproduce again
-
-### Generating install, deactivate and uninstall command from system report
-
-The system report shows plugins comma separated and it includes the full name of the plugin like `add-admin-css/add-admin-css.php, admin-menu-editor-pro/menu-editor.php`. However, `wp plugin` expects a space separated formate like this `add-admin-css admin-menu-editor-pro`. You can easily generate the WP command by using the script in `scripts/generate_wp_plugins_command.php` like this:
-
-    php scripts/generate_wp_plugins_command.php add-admin-css/add-admin-css.php, admin-menu-editor-pro/menu-editor.php
-
-This will generate the command `wp plugin install add-admin-css admin-menu-editor-pro`.
-
-If you want to later deactivate these plugins again or even uninstall them, then you can add `uninstall` or `deactivate` as the first parameter:
-
-    php scripts/generate_wp_plugins_command.php uninstall add-admin-css/add-admin-css.php, admin-menu-editor-pro/menu-editor.php
-
-    php scripts/generate_wp_plugins_command.php deactivate add-admin-css/add-admin-css.php, admin-menu-editor-pro/menu-editor.php
