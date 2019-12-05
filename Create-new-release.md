@@ -5,7 +5,7 @@
 * Create a PR to merge `develop` into `master`
 * You will be only able to merge into `master` if tests pass
 * Once you merge it will automatically update the assets dir in the WordPress SVN and therefore update our Marketplace page
-* Create a new release (either through github.com or if you have hub installed using this command) `cd scripts &&  ./create_tag.sh $VERSION_NUMBER` eg `cd scripts && ./create_tag.sh 1.0.0` 
+* Create a new release (either through github.com or if you have [hub](https://github.com/github/hub) installed using this command) `cd scripts &&  ./create_tag.sh $VERSION_NUMBER` eg `cd scripts && ./create_tag.sh 1.0.0` 
 * Execute the deploy script: `cd scripts &&  ./deploy.sh $VERSION $SVN_USERNAME $SVN_PASSWORD`. This will deploy the latest `master` to WordPress.
 
 ## Updating only the WordPress Marketplace page without code changes
