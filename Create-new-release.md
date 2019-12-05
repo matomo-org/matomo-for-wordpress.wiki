@@ -1,3 +1,5 @@
+Note: You may need to set your SVN `http-timeout` servers setting to something like 10800 (3 hours) as otherwise SVN commit may time out.
+
 ## Creating a new release of our plugin on the WP marketplace with code changes
 
 * Adjust the version number in `matomo.php` where it says eg `Version: 1.0.0`
