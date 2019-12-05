@@ -15,7 +15,7 @@ Not tested yet this flow: I reckon in case we want to update our Marketplace app
 It is important that basically no other code changes besides the readme.txt and/or the assets in the `.wordpress-org` folder. The below script usually checks that no other changes were made. To deploy the changes execute this script:
 
 ```
-cd scripts &&  ./deploy_marketplace_only.sh $SVN_USERNAME $SVN_PASSWORD`. 
+cd scripts &&  ./deploy_marketplace_only.sh $SVN_USERNAME $SVN_PASSWORD 
 ```
 
 This will deploy the latest `master` to WordPress.
