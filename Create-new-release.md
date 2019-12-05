@@ -6,12 +6,16 @@
 * You will be only able to merge into `master` if tests pass
 * Once you merge it will automatically update the assets dir in the WordPress SVN and therefore update our Marketplace page
 * Create a new release (either through github.com or if you have hub installed using this command) `cd scripts &&  ./create_tag.sh $VERSION_NUMBER` eg `cd scripts && ./create_tag.sh 1.0.0` 
-* Execute the deploy scripts `cd scripts &&  ./deploy.sh $VERSION $SVN_USERNAME $SVN_PASSWORD`. This will deploy the latest `master` to WordPress.
+* Execute the deploy script: `cd scripts &&  ./deploy.sh $VERSION $SVN_USERNAME $SVN_PASSWORD`. This will deploy the latest `master` to WordPress.
 
 ## Updating only the WordPress Marketplace page without code changes
 
-We are using the [WordPress Plugin Readme/Assets Update](https://github.com/marketplace/actions/wordpress-plugin-readme-assets-update) GitHub action to be able to make changes on the Marketplace without needing to release a new version of our plugin and without our users needing to download an update.
+Not tested yet this flow: I reckon in case we want to update our Marketplace appearance without any new release we would create a branch from `master` where we tweak the readme or assets, then we create a PR to merge this into `master`. The `Stable tag` information in the readme should NOT be updated. Once we merge into `master` the Marketplace is supposed to be updated. We then need to merge these changes likely into `develop` as well and hopefully it won't be an issue to merge `develop` into `master` next time.
 
-I'm not fully sure how this works. I reckon in case we want to update the Marketplace without any new release we would create a branch from `master` where we tweak the readme or assets, then we create a PR to merge this into `master`. The `Stable tag` information in the readme should NOT be updated. Once we merge into `master` the Marketplace is supposed to be updated. We then need to merge these changes likely into `develop` as well and hopefully it won't be an issue to merge `develop` into `master` next time.
+It is important that basically no other code changes besides the readme.txt and/or the assets in the `.wordpress-org` folder. The below script usually checks that no other changes were made. To deploy the changes execute this script:
 
-As they mention in the GitHub action it is important that basically no other code changes besides the readme.txt and/or the assets in the `.wordpress-org` folder.
+```
+cd scripts &&  ./deploy_marketplace_only.sh $SVN_USERNAME $SVN_PASSWORD`. 
+```
+
+This will deploy the latest `master` to WordPress.
