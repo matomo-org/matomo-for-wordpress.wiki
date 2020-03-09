@@ -2,6 +2,8 @@ Note: You may need to set your SVN `http-timeout` servers setting to something l
 
 ## Creating a new release of our plugin on the WP marketplace with code changes
 
+* Add changelog entries if not done yet to `CHANGELOG.md`
+* Make sure to adjust changelog for the most recent version in `readme.txt`
 * Adjust the version number in `matomo.php` where it says eg `Version: 1.0.0`
 * Set the same version number in `readme.txt` where it says eg `Stable tag: 1.0.0` (there is a test making sure both look the same)
 * Create a PR to merge `develop` into `master`
