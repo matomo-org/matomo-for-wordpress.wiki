@@ -1,0 +1,3 @@
+If we notice a plugin is not compatible with Matomo, then we add this plugin to the [not compatible plugins FAQ](https://matomo.org/faq/wordpress/which-plugins-is-matomo-for-wordpress-known-to-be-not-compatible-with/) and [mark it as not compatible in the code](https://github.com/matomo-org/wp-matomo/blob/4.1.3/classes/WpMatomo/Admin/SystemReport.php#L53).
+
+If our plugin doesn't work at all when the other plugin is enabled or if we it could basically crash their WordPress frontend or most WP admin pages then we could also consider to automatically use safe mode when the other plugin is installed. To do this, [add the plugin name here](https://github.com/matomo-org/wp-matomo/blob/4.1.3/classes/WpMatomo.php#L180-L185). 
