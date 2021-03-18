@@ -13,6 +13,8 @@
     You can use `wp plugin deactivate` and `wp plugin deactivate --uninstall` to deactivate/uninstall these plugins afterwards. Make sure you don't uninstall Matomo plugin otherwise all unpushed code changes will be lost!
 * Try to reproduce again
 
+Some plugins won't be possible to be installed if they aren't on the WordPress plugins directory. If the plugin is not available on the WP plugins directory then we might not be able to reproduce the issue. For some plugins we may download a version from an official plugin website but only if the source is trusted.
+
 ## Helpful links
 
 * https://bethgsanders.com/basic-wordpress-troubleshooting/
