@@ -2,9 +2,9 @@
   * Make sure to try and reproduce the issue in MultiSite if needed. Might need to ask user whether MultiSite is used if not specifically mentioned
 * Ask user for [system report](https://matomo.org/faq/wordpress/how-do-i-find-and-copy-the-system-report-in-matomo-for-wordpress/). If they are not comfortable sharing it publicly then they could email it to us to wordpress@matomo.org
 * check for any relevant errors/warnings
-* To reproduce the issue you may need to enable the same plugins
-* Install WP CLI see https://wp-cli.org/
-* Install the same plugins using WP CLI. You can get the activated plugins from the "Active Plugins" row in the system report.
+* To reproduce the issue you may need to enable the same plugins, to do this follow these steps:
+  * Install WP CLI see https://wp-cli.org/
+  * Install the same plugins using WP CLI. You can get the activated plugins from the "Active Plugins" row in the system report.
     `wp plugin install --activate $pluginname1 $pluginname2 ...`
     
     Example:
