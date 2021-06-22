@@ -15,6 +15,8 @@
 
 Some plugins won't be possible to be installed if they aren't on the WordPress plugins directory. If the plugin is not available on the WP plugins directory then we might not be able to reproduce the issue. For some plugins we may download a version from an official plugin website but only if the source is trusted. We never install plugins that we receive by email from users or customers.
 
+If we still cannot reproduce the issue, we can ask the user to add a user for us on their WordPress for the email wordpress@matomo.org using the Matomo Super User role. Then we will only have access to the Matomo part in their WordPress but not anything else.
+
 ## Helpful links
 
 * https://bethgsanders.com/basic-wordpress-troubleshooting/
