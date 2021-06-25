@@ -1,5 +1,6 @@
 * Try to reproduce the issue
   * Make sure to read and understand the user's issue fully before trying to reproduce the issue.
+  * When trying to reproduce issues we currently usually reproduce the issue using the latest WordPress version which we have in our local install. If there is a critical issue we may also install the same version as the user's WordPress.
 * Ask user for [system report](https://matomo.org/faq/wordpress/how-do-i-find-and-copy-the-system-report-in-matomo-for-wordpress/). If they are not comfortable sharing it publicly then they could email it to us to wordpress@matomo.org. For example:
  * `Hey @username, I can't reproduce the issue just yet. Could you share your [System Report](https://matomo.org/faq/wordpress/how-do-i-find-and-copy-the-system-report-in-matomo-for-wordpress/) with us? Either as a comment (the report is anonymised automatically) or alternatively by email to wordpress@matomo.org. If you send this by email please comment here afterwards just in case the email goes into the spam folder. We will then try to reproduce it using a similar set up.`
 * When we receive the system report check for any relevant errors/warnings or incompatible plugins etc.
