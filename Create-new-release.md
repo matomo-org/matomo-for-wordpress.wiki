@@ -5,7 +5,7 @@ Note: You may need to set your SVN `http-timeout` servers setting to something l
 * Bump the version number in [readme.txt (Stable tag:...)](https://github.com/matomo-org/matomo-for-wordpress/blob/4.3.0/readme.txt#L7) and [matomo.php (Version:...)](https://github.com/matomo-org/matomo-for-wordpress/blob/4.3.0/matomo.php#L7). Both version numbers have to match / be the same version number. There should be also a test verifying this.
   * We always use the same major and minor version number as Matomo core. On occasion the patch number might defer. Eg if core is `4.3.0` then Matomo for WordPress version number is also `4.3.0`. If we then release meanwhile a new version of Matomo for WordPress then we make this `4.3.1`. If then Matomo core releases a `4.3.1` release then the next version number in Matomo for WordPress would be `4.3.2` and be slightly different to core. 
   * Adjust the version number in `matomo.php` where it says eg `Version: 1.0.0`
-  * Set the same version number in `readme.txt` where it says eg `Stable tag: 1.0.0` (there is a test making sure both look the same)
+  * Set the same version number in `readme.txt` where it says eg `Stable tag: 1.0.0`
 * Add any missing changelog entries if not done yet to `CHANGELOG.md`.
   * Go through the [recent commits](https://github.com/matomo-org/matomo-for-wordpress/commits) and check if any useful bug fix or new feature is mentioned in the changelog and if not, add it.
   * For example:
