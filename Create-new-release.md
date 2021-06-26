@@ -12,7 +12,7 @@ Note: You may need to set your SVN `http-timeout` servers setting to something l
 * Create a new release (either through github.com or if you have [hub](https://github.com/github/hub) installed using this command) `cd scripts &&  ./create_tag.sh $VERSION_NUMBER` eg `cd scripts && ./create_tag.sh 1.0.0` 
 * Execute the deploy script: `cd scripts &&  ./deploy.sh $VERSION $SVN_USERNAME $SVN_PASSWORD`. This will deploy the latest `live` to WordPress.
 
-## Updating only the WordPress Marketplace page without code changes
+## Updating only the WordPress Plugins Directory page without code changes
 
 Not tested yet this flow: I reckon in case we want to update our Marketplace appearance without any new release we would create a branch from `live` where we tweak the readme or assets, then we create a PR to merge this into `live`. The `Stable tag` information in the readme should NOT be updated. Once we merge into `live` the Marketplace is supposed to be updated. We then need to merge these changes likely into `develop` as well and hopefully it won't be an issue to merge `develop` into `live` next time.
 
