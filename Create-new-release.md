@@ -2,10 +2,19 @@ Note: You may need to set your SVN `http-timeout` servers setting to something l
 
 ## Creating a new release of our plugin on the WP marketplace with code changes
 
-* Add changelog entries if not done yet to `CHANGELOG.md`
-* Make sure to adjust changelog for the most recent version in `readme.txt`
-* Adjust the version number in `matomo.php` where it says eg `Version: 1.0.0`
-* Set the same version number in `readme.txt` where it says eg `Stable tag: 1.0.0` (there is a test making sure both look the same)
+* Bump the version number in [readme.txt (Stable tag:...)](https://github.com/matomo-org/matomo-for-wordpress/blob/4.3.0/readme.txt#L7) and [matomo.php (Version:...)](https://github.com/matomo-org/matomo-for-wordpress/blob/4.3.0/matomo.php#L7). Both version numbers have to match / be the same version number. There should be also a test verifying this.
+  * We always use the same major and minor version number as Matomo core. On occasion the patch number might defer. Eg if core is `4.3.0` then Matomo for WordPress version number is also `4.3.0`. If we then release meanwhile a new version of Matomo for WordPress then we make this `4.3.1`. If then Matomo core releases a `4.3.1` release then the next version number in Matomo for WordPress would be `4.3.2` and be slightly different to core. 
+  * Adjust the version number in `matomo.php` where it says eg `Version: 1.0.0`
+  * Set the same version number in `readme.txt` where it says eg `Stable tag: 1.0.0` (there is a test making sure both look the same)
+* Add any missing changelog entries if not done yet to `CHANGELOG.md`.
+  * Go through the [recent commits](https://github.com/matomo-org/matomo-for-wordpress/commits) and check if any useful bug fix or new feature is mentioned in the changelog and if not, add it.
+  * For example:
+```
+= 4.3.0 =
+* Update core to 4.3.1
+* Improve system report to show if there were visits in the last 5 days
+```
+* We don't update the changelog section in the `readme.txt` as we manage all in the `CHANGELOG.md` file. Otherwise we would need to get the changelog translated every time etc and if our coverage for translation is too low the translated plugin pages on the WP plugins directory won't appear anymore.
 * Create a PR to merge `develop` into `live`
 * You will be only able to merge into `live` if tests pass
 * Once you merge it will automatically update the assets dir in the WordPress SVN and therefore update our Marketplace page
