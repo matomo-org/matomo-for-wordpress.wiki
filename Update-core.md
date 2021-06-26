@@ -18,10 +18,17 @@ Follow these steps:
 = 4.3.0 =
 * Update core to 4.3.1
 ```
+* Do some manual testing (check reporting UI, works etc)
+  * click through all Matomo Analytics menu items in the WP Admin Dashboard and checking the UI still looks good and everything still works.    
+  * click through every tab if a page has multiple tabs.
+  * Open the Matomo reporting UI and check this still looks ok (be good to click through few pages)
+  * Open the Matomo admin UI and check this still looks ok (be good to click through few pages)
+  * Most other things should be covered by automated tests.
 * Push the changes
   * `git add app & git add assets & git add CHANGELOG.md & git add matomo.php & git add readme.txt`
   * `git commit -m 'Update Matomo core to $matomoVersion'`
   * git push origin matomo_core_$VERSION 
 * Create a PR
 * Check the tests are green
-* Do some manual testing (check reporting UI, works etc)
+* Merge the PR
+* [Release a new version](https://github.com/matomo-org/matomo-for-wordpress/wiki/Create-new-release)
