@@ -1,1 +1,1 @@
-Welcome to the wp-matomo wiki!
+Welcome to the Matomo for WordPress wiki!
