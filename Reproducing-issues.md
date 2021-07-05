@@ -10,7 +10,7 @@
      * If that is all looking good then we need to ask for access to the user's WordPress installation using the Matomo super user role (see further down how to ask for this). We can there in `Matomo Analytics -> Settings` temporarily enable the setting `Tracker Debug Mode:	Always Enabled`. This way we can see for every tracking request the output and what exactly fails. Important is to disable it again afterwards.
   * If reports aren't showing up but tracking is working, then have a look at this FAQ: https://matomo.org/faq/wordpress/#matomo-for-wordpress-is-not-showing-any-statistics-not-archiving-how-do-i-fix-it
   * If they cannot access the admin or something is not working there check out this FAQ: https://matomo.org/faq/wordpress/i-cannot-open-backend-page-how-do-i-troubleshoot-it/ 
-  * If our frontend breaks anything in the user's frontend (the actual website), this can have mostly 2 reasons:
+  * If our plugin breaks anything in the user's frontend (the actual website), this can have mostly 2 reasons:
     * Either our tracking code breaks something (this is unusual though unless they entered the Matomo tracking code manually -> Check in Matomo Analytics -> Settings if it's set to default tracking mode or manually. Also check the noscript tracking code which may be entered manually).
     * Or they have the `matomo_opt_out` shortcode embedded. We've had issues where this was not directly visible only after a click on privacy policy so we might want to search in the DOM inspector for matomo or opt out if this is somewhere embedded.
 * To reproduce the issue you may need to enable the same plugins, to do this follow these steps:
