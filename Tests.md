@@ -1,5 +1,3 @@
-# How to run tests?
-
 ## Preparation
 * [Install composer](https://getcomposer.org)
 * cd into the matomo plugin directory, eg `cd wp-content/plugins/matomo`
