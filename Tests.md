@@ -27,7 +27,9 @@ This is done [here](https://github.com/matomo-org/matomo-for-wordpress/blob/4.3.
 
 Sometimes a test might only fail for a regular WP install or MultiSite install.
 
-## How do I configure a test to only run for multisite?
+## FAQs
+
+### How do I configure a test to only run for multisite?
 
 You can add the following group to a test class or test method:
 
@@ -36,4 +38,18 @@ You can add the following group to a test class or test method:
   * @group ms-required
   */
 public function test_foo() {}
+```
+
+### What do I do if the test result is different for regular WP test and MultiSite test?
+
+Either it indicates a bug and you need to change the application logic. If a different return value is expected then you can adjust the expected value in the tests like this:
+
+```php
+	public function test_get_tmp_dir() {
+		if ( is_multisite() ) {
+			$this->assertSame( get_temp_dir() . 'wordpress/wp-content/uploads/matomo/tmp', $this->paths->get_tmp_dir() );
+		} else {
+			$this->assertSame( get_temp_dir() . 'wordpress/wp-content/cache/matomo', $this->paths->get_tmp_dir() );
+		}
+	}
 ```
