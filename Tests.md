@@ -27,7 +27,7 @@ This is done [here](https://github.com/matomo-org/matomo-for-wordpress/blob/4.3.
 
 Sometimes a test might only fail for a regular WP install or MultiSite install.
 
-## How do I run a test only for multisite?
+## How do I configure a test to only run for multisite?
 
 You can add the following group to a test class or test method:
 
