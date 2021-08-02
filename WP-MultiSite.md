@@ -22,9 +22,14 @@ In WordPress each blog has their own upload path. For example `wp-content/upload
 
 ### Data storage
 
-Matomo is installed for each blog individually. It's NOT one Matomo installation where each blog has a different idsite. By having a separate Matomo installation in the background each WP blog can configure Matomo differently which would otherwise not be possible. In some ways it also makes big Matomo log table schema changes faster because we have many smaller tables instead of one big table. At the same time there are many more tables to migrate which is a downside. Each blog has a different DB prefix in WordPress. For example blog `1` might have a prefix `wp_1` and blog `2` might have a prefix `wp_2` meaning there is eg a `wp_1_matomo_log_visit` table and a `wp_2_matomo_log_visit` table. Depending on the blog URL WordPress will set the correct DB prefix automatically.
+Matomo is installed for each blog individually. It's NOT one Matomo installation where each blog has a different idsite. By having a separate Matomo installation in the background 
+* each WP blog can configure Matomo differently which would otherwise not be possible. 
+* it makes big Matomo log table schema changes faster because we have many smaller tables instead of one big table. 
+* there are many DB tables to migrate when there is a DB update which is a downside. 
+* we can currently now show or generate a report across all blogs.
 
-Because each blog is a separate Matomo installation we can currently now show or generate a report across all blogs.
+Each blog has a different DB prefix in WordPress. For example blog `1` might have a prefix `wp_1` and blog `2` might have a prefix `wp_2` meaning there is eg a `wp_1_matomo_log_visit` table and a `wp_2_matomo_log_visit` table. Depending on the blog URL WordPress will set the correct DB prefix automatically.
+
 
 ## Managing many sites
 
