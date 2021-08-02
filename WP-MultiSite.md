@@ -1,6 +1,7 @@
 Matomo differentiates between two different multi site modes:
 
 ## Matomo is network enabled
+
 In this mode, the tracking and access settings are managed in the network admin in one place and apply to all sites. An administrator of a site cannot view or change these settings.
 
 The privacy settings have to be configured per site currently.
