@@ -19,6 +19,7 @@ Follow these steps:
   * Open the Matomo admin UI and check this still looks ok (be good to click through few pages)
   * Most other things should be covered by automated tests.
 * Push the changes
+  * `cd ..`
   * `git add app & git add assets`
   * `git commit -m 'Update Matomo core to $matomoVersion'`
   * git push origin matomo_core_$VERSION 
