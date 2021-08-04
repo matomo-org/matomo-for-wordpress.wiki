@@ -22,7 +22,7 @@ Follow these steps:
   * `cd ..`
   * `git add app & git add assets`
   * `git commit -m 'Update Matomo core to $matomoVersion'`
-  * git push origin matomo_core_$VERSION 
+  * `git push origin matomo_core_$VERSION`
 * Create a PR
 * Check the tests are green
 * Merge the PR
