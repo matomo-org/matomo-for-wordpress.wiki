@@ -7,6 +7,7 @@ In below script replace:
 
 Follow these steps:
 
+* Checkout the `develop` branch and make sure you have the latest changes: `git checkout develop && git pull`
 * `git checkout -b matomo_core_$VERSION develop`
 * `cd scripts`
 * `./update-core.sh $matomoVersion`
