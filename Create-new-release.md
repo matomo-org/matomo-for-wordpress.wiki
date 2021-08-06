@@ -18,7 +18,6 @@ Note: You may need to set your SVN `http-timeout` servers setting to something l
 * Push these changes `git add matomo.php readme.txt CHANGELOG.md && git commit -m 'Update version number and changelog' && git push origin develop`
 * [Create a PR](https://github.com/matomo-org/matomo-for-wordpress/compare/live...develop) to merge `develop` into `live`. As name we use eg `Update live for upcoming $VERSION_NUMBER release`.
 * You will be only able to merge into `live` if tests pass
-* Once you merge it will automatically update the assets dir in the WordPress SVN and therefore update our Marketplace page
 * Create a new release (either through github.com or if you have [hub](https://github.com/github/hub) installed using this command) `cd scripts &&  ./create_tag.sh $VERSION_NUMBER` eg `cd scripts && ./create_tag.sh 1.0.0` 
 * Execute the deploy script: `cd scripts &&  ./deploy.sh $VERSION $SVN_USERNAME $SVN_PASSWORD`. This will deploy the latest `live` to WordPress.
 
