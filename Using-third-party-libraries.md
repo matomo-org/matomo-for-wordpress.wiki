@@ -1,3 +1,3 @@
 * Make sure the library we use is compatible with our GPL v3 license
 * Add a new entry to the file [LEGALNOTICE](https://github.com/matomo-org/matomo-for-wordpress/blob/develop/LEGALNOTICE) mentioning this new library and its license
-* In [.gitattributes](https://github.com/matomo-org/matomo-for-wordpress/blob/develop/.gitattributes) remove files that aren't needed for the release.
+* In [.gitattributes](https://github.com/matomo-org/matomo-for-wordpress/blob/develop/.gitattributes) remove files that aren't needed for the release to keep the release zip file as small as possible. We keep the license file and possible readme file if there is any.
