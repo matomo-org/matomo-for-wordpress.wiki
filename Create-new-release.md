@@ -24,7 +24,7 @@ See https://meta.trac.wordpress.org/ticket/3791 because WordPress has some linti
 
 These two commits show what needs to be done 
 
-* [commit](https://github.com/matomo-org/matomo-for-wordpress/commit/4b58dfa192689a6f72af2d5ca4a8d31e0d706796) and [diff](https://github.com/matomo-org/matomo-for-wordpress/commit/4b58dfa192689a6f72af2d5ca4a8d31e0d706796.diff))
+* [commit](https://github.com/matomo-org/matomo-for-wordpress/commit/4b58dfa192689a6f72af2d5ca4a8d31e0d706796) and [diff](https://github.com/matomo-org/matomo-for-wordpress/commit/4b58dfa192689a6f72af2d5ca4a8d31e0d706796.diff)
 * [commit](https://github.com/matomo-org/matomo-for-wordpress/commit/15bc80c209d7837a44047aed3b377f13e4b81927) and [diff](https://github.com/matomo-org/matomo-for-wordpress/commit/15bc80c209d7837a44047aed3b377f13e4b81927.diff)
 
 ### Steps to be completed by the release manager
