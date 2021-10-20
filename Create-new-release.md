@@ -27,6 +27,14 @@ These two commits show what needs to be done
 * [commit](https://github.com/matomo-org/matomo-for-wordpress/commit/4b58dfa192689a6f72af2d5ca4a8d31e0d706796) and [diff](https://github.com/matomo-org/matomo-for-wordpress/commit/4b58dfa192689a6f72af2d5ca4a8d31e0d706796.diff)
 * [commit](https://github.com/matomo-org/matomo-for-wordpress/commit/15bc80c209d7837a44047aed3b377f13e4b81927) and [diff](https://github.com/matomo-org/matomo-for-wordpress/commit/15bc80c209d7837a44047aed3b377f13e4b81927.diff)
 
+This will prevent an error like this:
+
+> svn: E165001: Commit failed (details follow):
+> svn: E165001: Commit blocked by pre-commit hook (exit code 1) with output:
+> ***********************************
+> PHP error in: matomo/tags/4.5.0/app/vendor/symfony/polyfill-mbstring/bootstrap80.php:
+> Parse error: syntax error, unexpected '|', expecting variable (T_VARIABLE) in Standard input code on line 15
+
 ### Steps to be completed by the release manager
 
 * You will be only able to merge into `live` if tests pass. This should be a **merge commit**, not a squash.
