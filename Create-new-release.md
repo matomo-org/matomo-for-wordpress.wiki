@@ -20,7 +20,7 @@ Note: You may need to set your SVN `http-timeout` servers setting to something l
 
 ### Steps to be completed by the release manager
 
-* You will be only able to merge into `live` if tests pass
+* You will be only able to merge into `live` if tests pass. This should be a **merge commit**, not a squash.
 * Create a new release (either through github.com or if you have [hub](https://github.com/github/hub) installed using this command) `cd scripts &&  ./create_tag.sh $VERSION_NUMBER` eg `cd scripts && ./create_tag.sh 1.0.0` 
 * Execute the deploy script: `cd scripts &&  ./deploy.sh $VERSION $SVN_USERNAME $SVN_PASSWORD`. This will deploy the latest `live` to WordPress.
 
