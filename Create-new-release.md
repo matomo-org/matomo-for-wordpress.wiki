@@ -18,6 +18,15 @@ Note: You may need to set your SVN `http-timeout` servers setting to something l
 * Push these changes `git add matomo.php readme.txt CHANGELOG.md && git commit -m 'Update version number and changelog' && git push origin develop`
 * [Create a PR](https://github.com/matomo-org/matomo-for-wordpress/compare/live...develop) to merge `develop` into `live`. As name we use eg `Update live for upcoming $VERSION_NUMBER release`.
 
+### Patching the polyfills
+
+See https://meta.trac.wordpress.org/ticket/3791 because WordPress has some linting when committing/releasing we temporarily need to adjust polyfills until WordPress upgraded the linting to PHP 8. 
+
+These two commits show what needs to be done 
+
+* [commit](https://github.com/matomo-org/matomo-for-wordpress/commit/4b58dfa192689a6f72af2d5ca4a8d31e0d706796) and [diff](https://github.com/matomo-org/matomo-for-wordpress/commit/4b58dfa192689a6f72af2d5ca4a8d31e0d706796.diff))
+* [commit](https://github.com/matomo-org/matomo-for-wordpress/commit/15bc80c209d7837a44047aed3b377f13e4b81927) and [diff](https://github.com/matomo-org/matomo-for-wordpress/commit/15bc80c209d7837a44047aed3b377f13e4b81927.diff)
+
 ### Steps to be completed by the release manager
 
 * You will be only able to merge into `live` if tests pass. This should be a **merge commit**, not a squash.
