@@ -22,10 +22,19 @@ Note: You may need to set your SVN `http-timeout` servers setting to something l
 
 See https://meta.trac.wordpress.org/ticket/3791 because WordPress has some linting when committing/releasing we temporarily need to adjust polyfills until WordPress upgraded the linting to PHP 8. 
 
-These two commits show what needs to be done 
+This commit shows what needs to be done 
 
-* [commit](https://github.com/matomo-org/matomo-for-wordpress/commit/4b58dfa192689a6f72af2d5ca4a8d31e0d706796) and [diff](https://github.com/matomo-org/matomo-for-wordpress/commit/4b58dfa192689a6f72af2d5ca4a8d31e0d706796.diff)
-* [commit](https://github.com/matomo-org/matomo-for-wordpress/commit/15bc80c209d7837a44047aed3b377f13e4b81927) and [diff](https://github.com/matomo-org/matomo-for-wordpress/commit/15bc80c209d7837a44047aed3b377f13e4b81927.diff)
+* [commit](https://github.com/matomo-org/matomo-for-wordpress/commit/bcba547f9c3185467a3f2f26d1853b2cafb62488) and [diff](https://github.com/matomo-org/matomo-for-wordpress/commit/bcba547f9c3185467a3f2f26d1853b2cafb62488.diff)
+
+```
+wget https://github.com/matomo-org/matomo-for-wordpress/commit/bcba547f9c3185467a3f2f26d1853b2cafb62488.diff
+git apply https://github.com/matomo-org/matomo-for-wordpress/commit/bcba547f9c3185467a3f2f26d1853b2cafb62488.diff
+rm bcba547f9c3185467a3f2f26d1853b2cafb62488.diff
+git add app/vendor/symfony/
+git diff --cached # check only these changes are included
+git commit -m 'patch polyfills so we can release a new version and it passes WordPress file check'
+git push origin develop
+```
 
 This will prevent an error like this:
 
