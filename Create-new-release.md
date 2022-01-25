@@ -52,7 +52,7 @@ This will prevent an error like this:
 
 ## Updating only the WordPress Plugins Directory page without code changes
 
-Not tested yet this flow: I reckon in case we want to update our Marketplace appearance without any new release we would create a branch from `live` where we tweak the readme or assets, then we create a PR to merge this into `live`. The `Stable tag` information in the readme should NOT be updated. Once we merge into `live` the Marketplace is supposed to be updated. We then need to merge these changes likely into `develop` as well and hopefully it won't be an issue to merge `develop` into `live` next time.
+In this case we want to update our Marketplace appearance without any new release we would create a branch from `live` where we tweak the readme or assets, then we create a PR to merge this into `live`. The `Stable tag` information in the readme should NOT be updated. Once we merge into `live` the Marketplace is supposed to be updated. We then need to merge these changes likely into `develop` as well and hopefully it won't be an issue to merge `develop` into `live` next time.
 
 * Update supported WordPress version in `readme.txt` in `develop` branch (eg through a PR or directly)
 * `git checkout live`
@@ -60,7 +60,7 @@ Not tested yet this flow: I reckon in case we want to update our Marketplace app
 * `git cherry-pick $commitHash` where `$commitHash` is the hash of the commit that changed the `readme.txt`
 * `git push origin live`
 
-It is important that basically no other code changes besides the readme.txt and/or the assets in the `.wordpress-org` folder. The below script usually checks that no other changes were made. To deploy the changes execute this script:
+It is important that basically no other code changes besides the readme.txt and/or the assets in the `.wordpress-org` folder. The below script usually checks that no other changes were made. To deploy the changes execute this script (requires linux, doesn't work in Mac so far. If you are a Mac user execute it on one of our servers):
 
 ```
 cd scripts &&  ./deploy_marketplace_only.sh $SVN_USERNAME $SVN_PASSWORD 
