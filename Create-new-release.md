@@ -66,4 +66,4 @@ It is important that basically no other code changes besides the readme.txt and/
 cd scripts &&  ./deploy_marketplace_only.sh $SVN_USERNAME $SVN_PASSWORD 
 ```
 
-This will deploy the latest `live` to WordPress.
+This will deploy the latest `live` to WordPress, but only the readme.txt.
