@@ -19,6 +19,7 @@ Follow these steps:
   * Open the Matomo reporting UI and check this still looks ok (be good to click through few pages)
   * Open the Matomo admin UI and check this still looks ok (be good to click through few pages)
   * Most other things should be covered by automated tests.
+* Edit the file classes/WpMatomo/Db/Settings.php to add the new created tables if any.
 * Push the changes
   * `cd ..`
   * `git add app & git add assets`
