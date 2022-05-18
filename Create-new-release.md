@@ -52,7 +52,7 @@ This will prevent an error like this:
 
 ## Updating only the WordPress Plugins Directory page without code changes
 
-In this case we want to update our Marketplace appearance without any new release we would create a branch from `live` where we tweak the readme or assets, then we create a PR to merge this into `live`. The `Stable tag` information in the readme should NOT be updated. Once we merge into `live` the Marketplace is supposed to be updated. We then need to merge these changes likely into `develop` as well and hopefully it won't be an issue to merge `develop` into `live` next time.
+In this case we want to update our WordPress Plugins Directory appearance without any new release we would create a branch from `live` where we tweak the readme or assets, then we create a PR to merge this into `live`. The `Stable tag` information in the readme should NOT be updated. Once we merge into `live` the Marketplace is supposed to be updated. We then need to merge these changes likely into `develop` as well and hopefully it won't be an issue to merge `develop` into `live` next time.
 
 * Update supported WordPress version in `readme.txt` in `develop` branch (eg through a PR or directly)
 * `git checkout live`
