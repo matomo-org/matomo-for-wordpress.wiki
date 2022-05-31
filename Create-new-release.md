@@ -28,7 +28,7 @@ This commit shows what needs to be done
 
 ```
 wget https://github.com/matomo-org/matomo-for-wordpress/commit/bcba547f9c3185467a3f2f26d1853b2cafb62488.diff
-git apply https://github.com/matomo-org/matomo-for-wordpress/commit/bcba547f9c3185467a3f2f26d1853b2cafb62488.diff
+git apply bcba547f9c3185467a3f2f26d1853b2cafb62488.diff
 rm bcba547f9c3185467a3f2f26d1853b2cafb62488.diff
 git add app/vendor/symfony/
 git diff --cached # check only these changes are included
