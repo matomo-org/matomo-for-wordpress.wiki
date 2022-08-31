@@ -53,9 +53,11 @@ This will prevent an error like this:
   * Open your local WordPress again which should now install a fresh Matomo successfully 
   * Click on every "Matomo Analytics" menu item in the WordPress Admin Dashboard and check it loads fine
   * Also open a few basic pages in the Matomo reporting user interface, the Matomo Tag Manager and the Matomo Admin.
-* You will be only able to merge into `live` if tests pass. This should be a **merge commit**, not a squash.
-* Create a new release (either through github.com or if you have [hub](https://github.com/github/hub) installed using this command) `cd scripts &&  ./create_tag.sh $VERSION_NUMBER` eg `cd scripts && ./create_tag.sh 1.0.0` 
-* Execute the deploy script: `cd scripts &&  ./deploy.sh $VERSION $SVN_USERNAME $SVN_PASSWORD`. This will deploy the latest `live` to WordPress.
+* Create a new release by running the action https://github.com/matomo-org/matomo-for-wordpress/actions/workflows/release.yml`:
+  * Choose "develop" as branch
+  * Enter the optional parameter version. If not specified, it will be fetched from the readme.txt file.
+  * Enter the release password
+  * Run the action
 * Mention in our `wordpress-and-websites` slack that we have released a new version.
 
 ## Updating only the WordPress Plugins Directory page without code changes
