@@ -24,7 +24,7 @@ Follow these steps:
 * Run the unit tests cases by running the command `./vendor/bin/phpunit`
 * Push the changes
   * `cd ..`
-  * `git add app & git add assets`
+  * `git add app & git add assets && git add readme.txt && git add matomo.php && git add classes/WpMatomo/Db/Settings.php`
   * `git commit -m 'Update Matomo core to $matomoVersion'`
   * `git push origin matomo_core_$VERSION`
 * Create a PR
