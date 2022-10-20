@@ -23,7 +23,7 @@ Follow these steps:
 * Edit the file `classes/WpMatomo/Db/Settings.php` to add the new created tables in the app/core/Updates files.
 * Run the unit tests cases by running the command `cd .. && ./vendor/bin/phpunit`
 * Push the changes
-  * `git add app & git add assets && git add readme.txt && git add matomo.php && git add classes/WpMatomo/Db/Settings.php`
+  * `git add app assets readme.txt matomo.php classes/WpMatomo/Db/Settings.php`
   * `git commit -m 'Update Matomo core to $matomoVersion'`
   * `git push origin matomo_core_$VERSION`
 * Create a PR
