@@ -21,9 +21,8 @@ Follow these steps:
   * Open the Matomo admin UI and check this still looks ok (be good to click through few pages)
   * Most other things should be covered by automated tests.
 * Edit the file `classes/WpMatomo/Db/Settings.php` to add the new created tables in the app/core/Updates files.
-* Run the unit tests cases by running the command `./vendor/bin/phpunit`
+* Run the unit tests cases by running the command `cd .. && ./vendor/bin/phpunit`
 * Push the changes
-  * `cd ..`
   * `git add app & git add assets && git add readme.txt && git add matomo.php && git add classes/WpMatomo/Db/Settings.php`
   * `git commit -m 'Update Matomo core to $matomoVersion'`
   * `git push origin matomo_core_$VERSION`
