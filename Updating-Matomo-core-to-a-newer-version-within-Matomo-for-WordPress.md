@@ -19,6 +19,7 @@ Follow these steps:
   * click through every tab if a page has multiple tabs.
   * Open the Matomo reporting UI and check this still looks ok (be good to click through few pages)
   * Open the Matomo admin UI and check this still looks ok (be good to click through few pages)
+  * Open the Matomo admin UI, and check the User Opt Out page contains the [matomo_opt_out] short code
   * Most other things should be covered by automated tests.
 * Edit the file `classes/WpMatomo/Db/Settings.php` to add the new created tables in the app/core/Updates files.
 * Run the unit tests cases by running the command `cd .. && ./vendor/bin/phpunit`
