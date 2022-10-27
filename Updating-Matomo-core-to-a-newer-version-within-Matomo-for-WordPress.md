@@ -12,7 +12,7 @@ Follow these steps:
 * `cd scripts`
 * `./update-core.sh $matomoVersion`
 * Ensure that the developer mode is disabled in the config.ini.php file
-* Follow the steps described in output. There are a few more commands to execute which are printed in the output of the update-core command
+* Follow the steps described in output: There are a few more commands to execute which are printed in the output of the update-core command
 * Increase the version number in `matomo.php` and `readme.txt` according to the step in https://github.com/matomo-org/matomo-for-wordpress/wiki/Create-new-release#creating-a-new-release-of-our-plugin-on-the-wp-marketplace-with-code-changes
 * Do some manual testing (check reporting UI, works etc)
   * click through all Matomo Analytics menu items in the WP Admin Dashboard and checking the UI still looks good and everything still works.    
