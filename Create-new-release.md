@@ -21,6 +21,7 @@ Note: You may need to set your SVN `http-timeout` servers setting to something l
   * `git push origin $BRANCH_NAME`
 * Create a PR
 * Add a reviewer and have changes reviewed
+* Check the tests are green
 * Merge the PR to the develop branch
 * [Create a PR](https://github.com/matomo-org/matomo-for-wordpress/compare/live...develop) to merge `develop` into `live`. As name we use eg `Update live for upcoming $VERSION_NUMBER release`.
 
