@@ -28,6 +28,7 @@ Follow these steps:
   * `git commit -m 'Update Matomo core to $matomoVersion'`
   * `git push origin matomo_core_$VERSION`
 * Create a PR
+* Add a reviewer and have the changes reviewed
 * Check the tests are green
 * Merge the PR
 * [Release a new version](https://github.com/matomo-org/matomo-for-wordpress/wiki/Create-new-release)
