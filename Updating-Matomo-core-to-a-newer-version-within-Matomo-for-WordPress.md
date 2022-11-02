@@ -32,4 +32,4 @@ Follow these steps:
 * Add a reviewer and have the changes reviewed
 * Check the tests are green
 * Merge the PR
-* [Release a new version](https://github.com/matomo-org/matomo-for-wordpress/wiki/Create-new-release)
+* [Create a release PR](https://github.com/matomo-org/matomo-for-wordpress/compare/live...develop) to merge `develop` into `live`. As name we use eg `Update live for upcoming $VERSION_NUMBER release`.
