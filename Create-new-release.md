@@ -15,7 +15,13 @@ Note: You may need to set your SVN `http-timeout` servers setting to something l
 * Improve system report to show if there were visits in the last 5 days
 ```
 * We don't update the changelog section in the `readme.txt` as we manage all in the `CHANGELOG.md` file. Otherwise we would need to get the changelog translated every time etc and if our coverage for translation is too low the translated plugin pages on the WP plugins directory won't appear anymore.
-* Push these changes `git add matomo.php readme.txt CHANGELOG.md && git commit -m 'Update version number and changelog' && git push origin develop`
+* Push the changes
+  * `git add app matomo.php readme.txt CHANGELOG.md`
+  * `git commit -m 'Update version number and changelog'`
+  * `git push origin $BRANCH_NAME`
+* Create a PR
+* Add a reviewer and have changes reviewed
+* Merge the PR to the develop branch
 * [Create a PR](https://github.com/matomo-org/matomo-for-wordpress/compare/live...develop) to merge `develop` into `live`. As name we use eg `Update live for upcoming $VERSION_NUMBER release`.
 
 ### Patching the polyfills
