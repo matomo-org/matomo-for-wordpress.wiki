@@ -33,3 +33,4 @@ Follow these steps:
 * Check the tests are green
 * Merge the PR
 * [Create a release PR](https://github.com/matomo-org/matomo-for-wordpress/compare/live...develop) to merge `develop` into `live`. As name we use eg `Update live for upcoming $VERSION_NUMBER release`.
+* Then notify the release manager that there is a new release to merge.
