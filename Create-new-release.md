@@ -60,7 +60,8 @@ This will prevent an error like this:
   * Open your local WordPress again which should now install a fresh Matomo successfully 
   * Click on every "Matomo Analytics" menu item in the WordPress Admin Dashboard and check it loads fine
   * Also open a few basic pages in the Matomo reporting user interface, the Matomo Tag Manager and the Matomo Admin.
-* Create a new release by running the action https://github.com/matomo-org/matomo-for-wordpress/actions/workflows/release.yml`:
+* Create a new release by running the action https://github.com/matomo-org/matomo-for-wordpress/actions/workflows/release.yml:
+  * Click on "Run workflow"
   * Choose "develop" as branch
   * Enter the optional parameter version. If not specified, it will be fetched from the readme.txt file.
   * Enter the release password
