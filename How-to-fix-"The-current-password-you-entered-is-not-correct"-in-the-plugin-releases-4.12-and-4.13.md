@@ -188,4 +188,5 @@ return array(
 		))
 );
 ```
+In this configuration, Matomo will continue to ask you a password, but you can leave the field blank: it will work.
 
