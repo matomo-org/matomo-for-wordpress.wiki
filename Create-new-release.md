@@ -64,7 +64,7 @@ This will prevent an error like this:
   * Click on "Run workflow"
   * Choose "develop" as branch
   * Enter the optional parameter version. If not specified, it will be fetched from the readme.txt file.
-  * Enter the release password
+  * Enter the release password which is in the development websites keypass
   * Run the action
 * We'll know it worked by viewing https://wordpress.org/plugins/matomo/ and checking for the version number to see if it's updated and also by looking into the action details.
 * Mention in our `wordpress-and-websites` slack that we have released a new version.
