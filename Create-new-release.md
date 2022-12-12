@@ -66,6 +66,7 @@ This will prevent an error like this:
   * Enter the optional parameter version. If not specified, it will be fetched from the readme.txt file.
   * Enter the release password
   * Run the action
+* We'll know it worked by viewing https://wordpress.org/plugins/matomo/ and checking for the version number to see if it's updated and also by looking into the action details.
 * Mention in our `wordpress-and-websites` slack that we have released a new version.
 
 ## Updating only the WordPress Plugins Directory page without code changes
